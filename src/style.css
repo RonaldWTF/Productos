@@ -1,0 +1,225 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(120deg, #f7fafc 0%, #c3e0f7 100%);
+  color: #222;
+  margin: 0;
+  padding: 24px;
+}
+
+#container {
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 900px;
+  margin: 32px auto;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.12);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 32px;
+  font-size: 2.2rem;
+  color: #2d6cdf;
+  letter-spacing: 1px;
+}
+
+#btn-add, button#btn-volver {
+  background: linear-gradient(90deg, #2d6cdf 0%, #6ed6ff 100%);
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.2s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+}
+
+#btn-add:hover, button#btn-volver:hover {
+  background: linear-gradient(90deg, #1e4fa3 0%, #4fc3f7 100%);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  background: #f7fafc;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(44, 62, 80, 0.06);
+}
+
+table th, table td {
+  padding: 16px 12px;
+  text-align: center;
+}
+
+table th {
+  background: #2d6cdf;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+}
+
+table tr:nth-child(even) {
+  background-color: #e3f2fd;
+}
+
+table tr:hover {
+  background-color: #bbdefb;
+  transition: background 0.2s;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.actions button, .editar, .eliminar {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.editar {
+  background: #ffd54f;
+  color: #222;
+}
+
+.editar:hover {
+  background: #ffe082;
+}
+
+.eliminar {
+  background: #ef5350;
+  color: #fff;
+}
+
+.eliminar:hover {
+  background: #e53935;
+}
+
+#img-hero, #img-prod {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+  margin: 0 auto;
+  display: block;
+}
+
+#container-form {
+  display: flex; /* Mostrar el modal SIEMPRE en insertar y editar */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(44, 62, 80, 0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+#container-form.active {
+  display: flex;
+}
+
+#container-form label {
+  font-size: 1rem;
+  color: #2d6cdf;
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+#container-form input, #container-form input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 1px solid #b0bec5;
+  border-radius: 6px;
+  box-sizing: border-box;
+  font-size: 1rem;
+  background: #f7fafc;
+  color: #222;
+}
+
+.modal-content {
+  background: #fff;
+  color: #222;
+  width: 420px;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(44, 62, 80, 0.18);
+  text-align: center;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal-content h2 {
+  margin-bottom: 24px;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #2d6cdf;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+}
+
+.btn-guardar {
+  width: 48%;
+  padding: 12px;
+  background: linear-gradient(90deg, #43e97b 0%, #38f9d7 100%);
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-guardar:hover {
+  background: linear-gradient(90deg, #11998e 0%, #38f9d7 100%);
+}
+
+.btn-cancelar {
+  width: 48%;
+  padding: 12px;
+  background: linear-gradient(90deg, #ff5858 0%, #f09819 100%);
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-cancelar:hover {
+  background: linear-gradient(90deg, #f85757 0%, #f09819 100%);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
